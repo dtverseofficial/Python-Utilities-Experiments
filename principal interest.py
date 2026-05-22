@@ -1,0 +1,7 @@
+Pa = int(input("Input Principal Amount:"))
+Rate = int(input("Input Rate:"))
+Time = int(input("Input Time(In Years)"))
+SI = ((Pa*Rate*Time)/100)
+FI = (Pa+SI)
+print("Simple Interest:" , SI)
+print("Final Amount:" , FI)

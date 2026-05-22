@@ -1,0 +1,5 @@
+day = int(input("Enter Date:"))
+month = int(input("Which MOnth?:"))
+day_left = ((month-1)*(30+day))
+print ("Day Passed In This Year:" , day_left)
+input ("")
